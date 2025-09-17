@@ -1,0 +1,18 @@
+/* writer/css/writer_style.css */
+.container {
+  background: #f9fff9;
+}
+
+h2 {
+  color: #1a8f1a;
+}
+
+table {
+  background: #fcfffc;
+}
+table th {
+  background: #d8fcd8;
+}
+table tr:hover {
+  background: #eaffea;
+}

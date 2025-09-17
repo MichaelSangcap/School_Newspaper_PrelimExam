@@ -1,0 +1,44 @@
+/* admin/css/admin_style.css */
+.container {
+  background: #fffaf2;
+}
+
+h2 {
+  color: #b45f06;
+}
+
+ul li a {
+  background: #ffebc1;
+  padding: 8px 14px;
+  display: inline-block;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  color: #333;
+}
+ul li a:hover {
+  background: #fddc8c;
+}
+
+/* Offset for sticky header */
+body {
+  margin: 0;
+  padding-top: 70px; /* adjust to header height */
+}
+
+/* Navbar links styling */
+header nav ul li a {
+  color: black !important;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+header nav ul li a:hover {
+  text-decoration: underline;
+  color: #155724; /* darker green hover effect */
+}
+
+/* Optional: make the header background more lively on hover */
+header {
+  transition: background-color 0.3s ease;
+}
+
